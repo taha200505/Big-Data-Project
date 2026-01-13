@@ -1,0 +1,87 @@
+{
+  "order_header": {
+    "order_id": "PO-2025-12-15-SUP001",
+    "order_date": "2025-12-15",
+    "delivery_date_requested": "2025-12-17",
+    "order_type": "REPLENISHMENT",
+    "currency": "MAD"
+  },
+  "supplier": {
+    "supplier_id": "SUP001",
+    "supplier_name": "Centrale Laitiere du Maroc",
+    "supplier_city": "Casablanca",
+    "contact_email": "contact@centralelaitiere.ma"
+  },
+  "order_summary": {
+    "total_lines": 6,
+    "total_units": 6826,
+    "total_amount_mad": 55803.2
+  },
+  "order_lines": [
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU001",
+      "product_name": "Centrale Laitiere Milk 1L",
+      "order_quantity": 1404,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 6.0,
+      "line_total_mad": 8424.0
+    },
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU002",
+      "product_name": "Danone Yogurt 125g",
+      "order_quantity": 648,
+      "pack_size": 24,
+      "lead_time_days": 1,
+      "unit_cost_mad": 2.2,
+      "line_total_mad": 1425.6
+    },
+    {
+      "warehouse_id": "WH002",
+      "sku": "SKU001",
+      "product_name": "Centrale Laitiere Milk 1L",
+      "order_quantity": 984,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 6.0,
+      "line_total_mad": 5904.0
+    },
+    {
+      "warehouse_id": "WH002",
+      "sku": "SKU002",
+      "product_name": "Danone Yogurt 125g",
+      "order_quantity": 1008,
+      "pack_size": 24,
+      "lead_time_days": 1,
+      "unit_cost_mad": 2.2,
+      "line_total_mad": 2217.6
+    },
+    {
+      "warehouse_id": "WH002",
+      "sku": "SKU003",
+      "product_name": "Fromage de Chefchaouen 200g",
+      "order_quantity": 1510,
+      "pack_size": 10,
+      "lead_time_days": 2,
+      "unit_cost_mad": 20.0,
+      "line_total_mad": 30200.0
+    },
+    {
+      "warehouse_id": "WH003",
+      "sku": "SKU001",
+      "product_name": "Centrale Laitiere Milk 1L",
+      "order_quantity": 1272,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 6.0,
+      "line_total_mad": 7632.0
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-01-13T23:09:10.658381",
+    "generated_by": "procurement_pipeline",
+    "batch_date": "2025-12-15"
+  }
+}

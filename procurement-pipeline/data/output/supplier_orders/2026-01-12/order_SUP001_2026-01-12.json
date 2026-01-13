@@ -1,0 +1,207 @@
+{
+  "order_header": {
+    "order_id": "PO-2026-01-12-SUP001",
+    "order_date": "2026-01-12",
+    "delivery_date_requested": "2026-01-14",
+    "order_type": "REPLENISHMENT",
+    "currency": "MAD"
+  },
+  "supplier": {
+    "supplier_id": "SUP001",
+    "supplier_name": "Centrale Laitiere du Maroc",
+    "supplier_city": "Casablanca",
+    "contact_email": "contact@centralelaitiere.ma"
+  },
+  "order_summary": {
+    "total_lines": 18,
+    "total_units": 16042,
+    "total_amount_mad": 132564.8
+  },
+  "order_lines": [
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU001",
+      "product_name": "Centrale Laitiere Milk 1L",
+      "order_quantity": 852,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 6.0,
+      "line_total_mad": 5112.0
+    },
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU001",
+      "product_name": "Centrale Laitiere Milk 1L",
+      "order_quantity": 804,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 6.0,
+      "line_total_mad": 4824.0
+    },
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU001",
+      "product_name": "Centrale Laitiere Milk 1L",
+      "order_quantity": 756,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 6.0,
+      "line_total_mad": 4536.0
+    },
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU002",
+      "product_name": "Danone Yogurt 125g",
+      "order_quantity": 1392,
+      "pack_size": 24,
+      "lead_time_days": 1,
+      "unit_cost_mad": 2.2,
+      "line_total_mad": 3062.4
+    },
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU002",
+      "product_name": "Danone Yogurt 125g",
+      "order_quantity": 120,
+      "pack_size": 24,
+      "lead_time_days": 1,
+      "unit_cost_mad": 2.2,
+      "line_total_mad": 264.0
+    },
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU002",
+      "product_name": "Danone Yogurt 125g",
+      "order_quantity": 288,
+      "pack_size": 24,
+      "lead_time_days": 1,
+      "unit_cost_mad": 2.2,
+      "line_total_mad": 633.6
+    },
+    {
+      "warehouse_id": "WH002",
+      "sku": "SKU001",
+      "product_name": "Centrale Laitiere Milk 1L",
+      "order_quantity": 984,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 6.0,
+      "line_total_mad": 5904.0
+    },
+    {
+      "warehouse_id": "WH002",
+      "sku": "SKU001",
+      "product_name": "Centrale Laitiere Milk 1L",
+      "order_quantity": 828,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 6.0,
+      "line_total_mad": 4968.0
+    },
+    {
+      "warehouse_id": "WH002",
+      "sku": "SKU001",
+      "product_name": "Centrale Laitiere Milk 1L",
+      "order_quantity": 864,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 6.0,
+      "line_total_mad": 5184.0
+    },
+    {
+      "warehouse_id": "WH002",
+      "sku": "SKU002",
+      "product_name": "Danone Yogurt 125g",
+      "order_quantity": 264,
+      "pack_size": 24,
+      "lead_time_days": 1,
+      "unit_cost_mad": 2.2,
+      "line_total_mad": 580.8
+    },
+    {
+      "warehouse_id": "WH002",
+      "sku": "SKU002",
+      "product_name": "Danone Yogurt 125g",
+      "order_quantity": 96,
+      "pack_size": 24,
+      "lead_time_days": 1,
+      "unit_cost_mad": 2.2,
+      "line_total_mad": 211.2
+    },
+    {
+      "warehouse_id": "WH002",
+      "sku": "SKU002",
+      "product_name": "Danone Yogurt 125g",
+      "order_quantity": 1584,
+      "pack_size": 24,
+      "lead_time_days": 1,
+      "unit_cost_mad": 2.2,
+      "line_total_mad": 3484.8
+    },
+    {
+      "warehouse_id": "WH002",
+      "sku": "SKU003",
+      "product_name": "Fromage de Chefchaouen 200g",
+      "order_quantity": 1160,
+      "pack_size": 10,
+      "lead_time_days": 2,
+      "unit_cost_mad": 20.0,
+      "line_total_mad": 23200.0
+    },
+    {
+      "warehouse_id": "WH002",
+      "sku": "SKU003",
+      "product_name": "Fromage de Chefchaouen 200g",
+      "order_quantity": 1150,
+      "pack_size": 10,
+      "lead_time_days": 2,
+      "unit_cost_mad": 20.0,
+      "line_total_mad": 23000.0
+    },
+    {
+      "warehouse_id": "WH002",
+      "sku": "SKU003",
+      "product_name": "Fromage de Chefchaouen 200g",
+      "order_quantity": 1300,
+      "pack_size": 10,
+      "lead_time_days": 2,
+      "unit_cost_mad": 20.0,
+      "line_total_mad": 26000.0
+    },
+    {
+      "warehouse_id": "WH003",
+      "sku": "SKU001",
+      "product_name": "Centrale Laitiere Milk 1L",
+      "order_quantity": 1248,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 6.0,
+      "line_total_mad": 7488.0
+    },
+    {
+      "warehouse_id": "WH003",
+      "sku": "SKU001",
+      "product_name": "Centrale Laitiere Milk 1L",
+      "order_quantity": 1284,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 6.0,
+      "line_total_mad": 7704.0
+    },
+    {
+      "warehouse_id": "WH003",
+      "sku": "SKU001",
+      "product_name": "Centrale Laitiere Milk 1L",
+      "order_quantity": 1068,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 6.0,
+      "line_total_mad": 6408.0
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-01-13T23:07:26.163211",
+    "generated_by": "procurement_pipeline",
+    "batch_date": "2026-01-12"
+  }
+}

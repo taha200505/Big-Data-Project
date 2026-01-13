@@ -1,0 +1,37 @@
+{
+  "order_header": {
+    "order_id": "PO-2025-12-15-SUP004",
+    "order_date": "2025-12-15",
+    "delivery_date_requested": "2025-12-17",
+    "order_type": "REPLENISHMENT",
+    "currency": "MAD"
+  },
+  "supplier": {
+    "supplier_id": "SUP004",
+    "supplier_name": "Unimer Conserves",
+    "supplier_city": "Safi",
+    "contact_email": "sales@unimer.ma"
+  },
+  "order_summary": {
+    "total_lines": 1,
+    "total_units": 1632,
+    "total_amount_mad": 15504.0
+  },
+  "order_lines": [
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU007",
+      "product_name": "Unimer Sardines in Oil 125g",
+      "order_quantity": 1632,
+      "pack_size": 48,
+      "lead_time_days": 2,
+      "unit_cost_mad": 9.5,
+      "line_total_mad": 15504.0
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-01-13T23:09:10.659109",
+    "generated_by": "procurement_pipeline",
+    "batch_date": "2025-12-15"
+  }
+}

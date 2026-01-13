@@ -1,0 +1,87 @@
+{
+  "order_header": {
+    "order_id": "PO-2026-01-12-SUP009",
+    "order_date": "2026-01-12",
+    "delivery_date_requested": "2026-01-13",
+    "order_type": "REPLENISHMENT",
+    "currency": "MAD"
+  },
+  "supplier": {
+    "supplier_id": "SUP009",
+    "supplier_name": "Dari Couspate",
+    "supplier_city": "Casablanca",
+    "contact_email": "sales@dari.ma"
+  },
+  "order_summary": {
+    "total_lines": 6,
+    "total_units": 7440,
+    "total_amount_mad": 70680.0
+  },
+  "order_lines": [
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU010",
+      "product_name": "Dari Couscous Medium 1kg",
+      "order_quantity": 696,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 9.5,
+      "line_total_mad": 6612.0
+    },
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU010",
+      "product_name": "Dari Couscous Medium 1kg",
+      "order_quantity": 708,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 9.5,
+      "line_total_mad": 6726.0
+    },
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU010",
+      "product_name": "Dari Couscous Medium 1kg",
+      "order_quantity": 1704,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 9.5,
+      "line_total_mad": 16188.0
+    },
+    {
+      "warehouse_id": "WH003",
+      "sku": "SKU010",
+      "product_name": "Dari Couscous Medium 1kg",
+      "order_quantity": 1608,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 9.5,
+      "line_total_mad": 15276.0
+    },
+    {
+      "warehouse_id": "WH003",
+      "sku": "SKU010",
+      "product_name": "Dari Couscous Medium 1kg",
+      "order_quantity": 1620,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 9.5,
+      "line_total_mad": 15390.0
+    },
+    {
+      "warehouse_id": "WH003",
+      "sku": "SKU010",
+      "product_name": "Dari Couscous Medium 1kg",
+      "order_quantity": 1104,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 9.5,
+      "line_total_mad": 10488.0
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-01-13T23:07:26.165190",
+    "generated_by": "procurement_pipeline",
+    "batch_date": "2026-01-12"
+  }
+}

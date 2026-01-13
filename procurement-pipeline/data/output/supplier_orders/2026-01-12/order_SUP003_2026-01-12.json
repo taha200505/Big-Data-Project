@@ -1,0 +1,47 @@
+{
+  "order_header": {
+    "order_id": "PO-2026-01-12-SUP003",
+    "order_date": "2026-01-12",
+    "delivery_date_requested": "2026-01-14",
+    "order_type": "REPLENISHMENT",
+    "currency": "MAD"
+  },
+  "supplier": {
+    "supplier_id": "SUP003",
+    "supplier_name": "Cosumar Sucre",
+    "supplier_city": "Casablanca",
+    "contact_email": "commercial@cosumar.ma"
+  },
+  "order_summary": {
+    "total_lines": 2,
+    "total_units": 1000,
+    "total_amount_mad": 7000.0
+  },
+  "order_lines": [
+    {
+      "warehouse_id": "WH003",
+      "sku": "SKU006",
+      "product_name": "Cosumar White Sugar 1kg",
+      "order_quantity": 560,
+      "pack_size": 20,
+      "lead_time_days": 2,
+      "unit_cost_mad": 7.0,
+      "line_total_mad": 3920.0
+    },
+    {
+      "warehouse_id": "WH003",
+      "sku": "SKU006",
+      "product_name": "Cosumar White Sugar 1kg",
+      "order_quantity": 440,
+      "pack_size": 20,
+      "lead_time_days": 2,
+      "unit_cost_mad": 7.0,
+      "line_total_mad": 3080.0
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-01-13T23:07:26.164270",
+    "generated_by": "procurement_pipeline",
+    "batch_date": "2026-01-12"
+  }
+}

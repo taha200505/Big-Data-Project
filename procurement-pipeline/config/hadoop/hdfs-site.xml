@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<configuration>
+    <!-- Replication factor (1 for single-node setup) -->
+    <property>
+        <name>dfs.replication</name>
+        <value>1</value>
+        <description>Default block replication. Single node = 1</description>
+    </property>
+
+    <!-- Block size (64MB for small academic datasets) -->
+    <property>
+        <name>dfs.blocksize</name>
+        <value>67108864</value>
+        <description>HDFS block size in bytes (64MB)</description>
+    </property>
+
+    <!-- NameNode directories -->
+    <property>
+        <name>dfs.namenode.name.dir</name>
+        <value>file:///hadoop/dfs/name</value>
+        <description>Path on the local filesystem where the NameNode stores the namespace</description>
+    </property>
+
+    <!-- DataNode directories -->
+    <property>
+        <name>dfs.datanode.data.dir</name>
+        <value>file:///hadoop/dfs/data</value>
+        <description>Path on the local filesystem where the DataNode stores blocks</description>
+    </property>
+
+    <!-- Permissions (relaxed for development) -->
+    <property>
+        <name>dfs.permissions.enabled</name>
+        <value>false</value>
+        <description>Disable permissions for easier development</description>
+    </property>
+
+    <!-- Web UI hostname -->
+    <property>
+        <name>dfs.namenode.http-address</name>
+        <value>0.0.0.0:9870</value>
+        <description>The address and the base port for the HDFS NameNode web UI</description>
+    </property>
+
+    <!-- Secondary NameNode (not used in single-node, but required) -->
+    <property>
+        <name>dfs.namenode.secondary.http-address</name>
+        <value>namenode:9868</value>
+    </property>
+
+    <!-- DataNode registration -->
+    <property>
+        <name>dfs.namenode.datanode.registration.ip-hostname-check</name>
+        <value>false</value>
+        <description>Disable IP-hostname check for Docker networking</description>
+    </property>
+</configuration>

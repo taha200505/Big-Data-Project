@@ -1,0 +1,197 @@
+{
+  "order_header": {
+    "order_id": "PO-2026-01-12-SUP006",
+    "order_date": "2026-01-12",
+    "delivery_date_requested": "2026-01-13",
+    "order_type": "REPLENISHMENT",
+    "currency": "MAD"
+  },
+  "supplier": {
+    "supplier_id": "SUP006",
+    "supplier_name": "Marjane Holding Produits Frais",
+    "supplier_city": "Rabat",
+    "contact_email": "b2b@marjane.ma"
+  },
+  "order_summary": {
+    "total_lines": 17,
+    "total_units": 9077,
+    "total_amount_mad": 104823.0
+  },
+  "order_lines": [
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU012",
+      "product_name": "Sultan Tea 200g",
+      "order_quantity": 828,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 15.0,
+      "line_total_mad": 12420.0
+    },
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU012",
+      "product_name": "Sultan Tea 200g",
+      "order_quantity": 648,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 15.0,
+      "line_total_mad": 9720.0
+    },
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU012",
+      "product_name": "Sultan Tea 200g",
+      "order_quantity": 1032,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 15.0,
+      "line_total_mad": 15480.0
+    },
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU015",
+      "product_name": "Fresh Tomatoes",
+      "order_quantity": 398,
+      "pack_size": 1,
+      "lead_time_days": 1,
+      "unit_cost_mad": 4.5,
+      "line_total_mad": 1791.0
+    },
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU015",
+      "product_name": "Fresh Tomatoes",
+      "order_quantity": 458,
+      "pack_size": 1,
+      "lead_time_days": 1,
+      "unit_cost_mad": 4.5,
+      "line_total_mad": 2061.0
+    },
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU015",
+      "product_name": "Fresh Tomatoes",
+      "order_quantity": 396,
+      "pack_size": 1,
+      "lead_time_days": 1,
+      "unit_cost_mad": 4.5,
+      "line_total_mad": 1782.0
+    },
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU016",
+      "product_name": "Fresh Potatoes",
+      "order_quantity": 242,
+      "pack_size": 1,
+      "lead_time_days": 1,
+      "unit_cost_mad": 3.0,
+      "line_total_mad": 726.0
+    },
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU016",
+      "product_name": "Fresh Potatoes",
+      "order_quantity": 235,
+      "pack_size": 1,
+      "lead_time_days": 1,
+      "unit_cost_mad": 3.0,
+      "line_total_mad": 705.0
+    },
+    {
+      "warehouse_id": "WH002",
+      "sku": "SKU015",
+      "product_name": "Fresh Tomatoes",
+      "order_quantity": 294,
+      "pack_size": 1,
+      "lead_time_days": 1,
+      "unit_cost_mad": 4.5,
+      "line_total_mad": 1323.0
+    },
+    {
+      "warehouse_id": "WH002",
+      "sku": "SKU015",
+      "product_name": "Fresh Tomatoes",
+      "order_quantity": 245,
+      "pack_size": 1,
+      "lead_time_days": 1,
+      "unit_cost_mad": 4.5,
+      "line_total_mad": 1102.5
+    },
+    {
+      "warehouse_id": "WH002",
+      "sku": "SKU015",
+      "product_name": "Fresh Tomatoes",
+      "order_quantity": 305,
+      "pack_size": 1,
+      "lead_time_days": 1,
+      "unit_cost_mad": 4.5,
+      "line_total_mad": 1372.5
+    },
+    {
+      "warehouse_id": "WH002",
+      "sku": "SKU016",
+      "product_name": "Fresh Potatoes",
+      "order_quantity": 100,
+      "pack_size": 1,
+      "lead_time_days": 1,
+      "unit_cost_mad": 3.0,
+      "line_total_mad": 300.0
+    },
+    {
+      "warehouse_id": "WH002",
+      "sku": "SKU016",
+      "product_name": "Fresh Potatoes",
+      "order_quantity": 100,
+      "pack_size": 1,
+      "lead_time_days": 1,
+      "unit_cost_mad": 3.0,
+      "line_total_mad": 300.0
+    },
+    {
+      "warehouse_id": "WH002",
+      "sku": "SKU016",
+      "product_name": "Fresh Potatoes",
+      "order_quantity": 100,
+      "pack_size": 1,
+      "lead_time_days": 1,
+      "unit_cost_mad": 3.0,
+      "line_total_mad": 300.0
+    },
+    {
+      "warehouse_id": "WH003",
+      "sku": "SKU012",
+      "product_name": "Sultan Tea 200g",
+      "order_quantity": 1104,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 15.0,
+      "line_total_mad": 16560.0
+    },
+    {
+      "warehouse_id": "WH003",
+      "sku": "SKU012",
+      "product_name": "Sultan Tea 200g",
+      "order_quantity": 1296,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 15.0,
+      "line_total_mad": 19440.0
+    },
+    {
+      "warehouse_id": "WH003",
+      "sku": "SKU012",
+      "product_name": "Sultan Tea 200g",
+      "order_quantity": 1296,
+      "pack_size": 12,
+      "lead_time_days": 1,
+      "unit_cost_mad": 15.0,
+      "line_total_mad": 19440.0
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-01-13T23:07:26.164719",
+    "generated_by": "procurement_pipeline",
+    "batch_date": "2026-01-12"
+  }
+}

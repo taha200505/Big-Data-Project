@@ -1,0 +1,37 @@
+{
+  "order_header": {
+    "order_id": "PO-2025-12-15-SUP005",
+    "order_date": "2025-12-15",
+    "delivery_date_requested": "2025-12-16",
+    "order_type": "REPLENISHMENT",
+    "currency": "MAD"
+  },
+  "supplier": {
+    "supplier_id": "SUP005",
+    "supplier_name": "Moulins Azzouz",
+    "supplier_city": "Fes",
+    "contact_email": "info@moulinsazzouz.ma"
+  },
+  "order_summary": {
+    "total_lines": 1,
+    "total_units": 50,
+    "total_amount_mad": 200.0
+  },
+  "order_lines": [
+    {
+      "warehouse_id": "WH003",
+      "sku": "SKU009",
+      "product_name": "Azzouz Wheat Flour 1kg",
+      "order_quantity": 50,
+      "pack_size": 25,
+      "lead_time_days": 1,
+      "unit_cost_mad": 4.0,
+      "line_total_mad": 200.0
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-01-13T23:09:10.659370",
+    "generated_by": "procurement_pipeline",
+    "batch_date": "2025-12-15"
+  }
+}

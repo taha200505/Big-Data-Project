@@ -1,0 +1,57 @@
+{
+  "order_header": {
+    "order_id": "PO-2026-01-12-SUP002",
+    "order_date": "2026-01-12",
+    "delivery_date_requested": "2026-01-15",
+    "order_type": "REPLENISHMENT",
+    "currency": "MAD"
+  },
+  "supplier": {
+    "supplier_id": "SUP002",
+    "supplier_name": "Huileries du Souss Belhassan",
+    "supplier_city": "Agadir",
+    "contact_email": "export@huilsouss.ma"
+  },
+  "order_summary": {
+    "total_lines": 3,
+    "total_units": 4362,
+    "total_amount_mad": 305340.0
+  },
+  "order_lines": [
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU004",
+      "product_name": "Huile Belhassan Olive Oil 1L",
+      "order_quantity": 1548,
+      "pack_size": 6,
+      "lead_time_days": 3,
+      "unit_cost_mad": 70.0,
+      "line_total_mad": 108360.0
+    },
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU004",
+      "product_name": "Huile Belhassan Olive Oil 1L",
+      "order_quantity": 1386,
+      "pack_size": 6,
+      "lead_time_days": 3,
+      "unit_cost_mad": 70.0,
+      "line_total_mad": 97020.0
+    },
+    {
+      "warehouse_id": "WH001",
+      "sku": "SKU004",
+      "product_name": "Huile Belhassan Olive Oil 1L",
+      "order_quantity": 1428,
+      "pack_size": 6,
+      "lead_time_days": 3,
+      "unit_cost_mad": 70.0,
+      "line_total_mad": 99960.0
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-01-13T23:07:26.163863",
+    "generated_by": "procurement_pipeline",
+    "batch_date": "2026-01-12"
+  }
+}

@@ -1,0 +1,134 @@
+version: '3.8'
+
+services:
+  # HDFS NameNode (also acts as DataNode in pseudo-distributed mode)
+  namenode:
+    image: bde2020/hadoop-namenode:2.0.0-hadoop3.2.1-java8
+    container_name: namenode
+    hostname: namenode
+    environment:
+      - CLUSTER_NAME=procurement-cluster
+      - CORE_CONF_fs_defaultFS=hdfs://namenode:8020
+      - HDFS_CONF_dfs_replication=1
+      - HDFS_CONF_dfs_namenode_datanode_registration_ip___hostname___check=false
+    ports:
+      - "9870:9870"  # NameNode Web UI
+      - "8020:8020"  # HDFS port
+      - "9000:9000"  # Legacy HDFS port
+    volumes:
+      - namenode_data:/hadoop/dfs/name
+      - ./data/raw:/data/raw
+      - ./data/output:/data/output
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:9870/ || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    networks:
+      - procurement-net
+
+  # HDFS DataNode
+  datanode:
+    image: bde2020/hadoop-datanode:2.0.0-hadoop3.2.1-java8
+    container_name: datanode
+    hostname: datanode
+    environment:
+      - CORE_CONF_fs_defaultFS=hdfs://namenode:8020
+      - HDFS_CONF_dfs_replication=1
+    ports:
+      - "9864:9864"  # DataNode Web UI
+    volumes:
+      - datanode_data:/hadoop/dfs/data
+    depends_on:
+      namenode:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:9864/ || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - procurement-net
+
+  # PostgreSQL (single instance for both Hive Metastore and application master data)
+  postgres:
+    image: postgres:14
+    container_name: postgres
+    hostname: postgres
+    environment:
+      POSTGRES_USER: postgres_admin
+      POSTGRES_PASSWORD: supersecure
+      POSTGRES_DB: postgres_admin
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./config/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql
+      - ./sql/postgres_schema.sql:/docker-entrypoint-initdb.d/02_schema.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres_admin -d postgres_admin"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks:
+      - procurement-net
+
+  # Hive Metastore (metadata only, no HiveServer2)
+  hive-metastore:
+    image: apache/hive:4.0.0
+    container_name: hive-metastore
+    hostname: hive-metastore
+    environment:
+      SERVICE_NAME: metastore
+      DB_DRIVER: postgres
+      SERVICE_OPTS: >
+        -Djavax.jdo.option.ConnectionDriverName=org.postgresql.Driver
+        -Djavax.jdo.option.ConnectionURL=jdbc:postgresql://postgres:5432/metastore_db
+        -Djavax.jdo.option.ConnectionUserName=metastore_user
+        -Djavax.jdo.option.ConnectionPassword=metastore_pass
+    volumes:
+      - ./config/postgres/postgresql.jar:/opt/hive/lib/postgresql.jar
+      - ./config/hive/hive-site.xml:/opt/hive/conf/hive-site.xml
+    ports:
+      - "9083:9083"  # Thrift metastore port
+    depends_on:
+      postgres:
+        condition: service_healthy
+      namenode:
+        condition: service_healthy
+      datanode:
+        condition: service_healthy
+    networks:
+      - procurement-net
+
+  # Trino Query Engine
+  trino:
+    image: trinodb/trino:latest
+    container_name: trino
+    hostname: trino
+    ports:
+      - "8080:8080"  # Trino Web UI and query port
+    volumes:
+      - ./config/trino:/etc/trino
+      - ./sql:/sql
+    environment:
+      - HADOOP_CONF_DIR=/etc/trino/hdfs
+    depends_on:
+      - hive-metastore
+      - postgres
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8080/v1/info || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    networks:
+      - procurement-net
+
+volumes:
+  namenode_data:
+  datanode_data:
+  postgres_data:
+
+networks:
+  procurement-net:
+    driver: bridge
